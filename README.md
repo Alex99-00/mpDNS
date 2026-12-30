@@ -1,4 +1,7 @@
 # mpDNS
+
+Do not use this. It is only a reference Implementation of rfc1035.
+
 A DNS server written in C. 
 The backend is a MySQL database. The configuration GUI is web-based and written in PHP (lol).
 
